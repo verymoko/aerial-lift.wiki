@@ -18,3 +18,11 @@
 * [Дополняющий комментарий к официальной статье.](https://medium.com/@larsbertram1?p=6a7c48008a1d) Про тени и удобные хитрости.
 * [Статья, похожая на официальную, но немного менее устаревшая и идет дальше.](https://nedmakesgames.medium.com/creating-custom-lighting-in-unitys-shader-graph-with-universal-render-pipeline-5ad442c27276) Например, она еще освещает bump mapping, тени, туман.
 * [Большой полноценный официальный проект со своим светом (наверное).](https://github.com/UnityTechnologies/open-project-1)
+
+### Chop-chop
+
+Наверное, лучший источник информации для этих целей.
+
+* [Видео объясняет не только свой свет, но и дальнейшую реализацию теней, GI и рамп (toon shading).](https://youtu.be/GGTTHOpUQDE?t=72)
+* [Сам проект содержит все вышеперечисленное, а так же каскады теней и световые пробы.](https://github.com/UnityTechnologies/open-project-1)
+* [Вики-статья рассказывает, где конкретно найти вышеперечисленное в проекте.](https://github.com/UnityTechnologies/open-project-1/wiki/Shading-model)
