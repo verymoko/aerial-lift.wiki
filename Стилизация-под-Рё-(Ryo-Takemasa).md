@@ -26,3 +26,5 @@
 * [Видео объясняет не только свой свет, но и дальнейшую реализацию теней, GI и рамп (toon shading).](https://youtu.be/GGTTHOpUQDE?t=72)
 * [Сам проект содержит все вышеперечисленное, а так же каскады теней и световые пробы.](https://github.com/UnityTechnologies/open-project-1)
 * [Вики-статья рассказывает, где конкретно найти вышеперечисленное в проекте.](https://github.com/UnityTechnologies/open-project-1/wiki/Shading-model)
+
+P.S.: [Ryo Takemasa](https://www.behance.net/ryotakemasa)
